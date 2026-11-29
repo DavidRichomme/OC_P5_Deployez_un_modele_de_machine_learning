@@ -10,7 +10,7 @@ def log_interaction(session, features: dict, probabilite: float, classe_predite:
         probabilite=probabilite,
         classe_predite=classe_predite,
     )
-    session.add(prediction)    # ajoute aussi l'input, relié par la relationship
+    session.add(prediction)
     session.commit()
     session.refresh(prediction)
     return prediction
