@@ -108,7 +108,7 @@ La documentation interactive (Swagger) est disponible sur `http://localhost:8000
 ### Routes
 
 | Méthode | Route | Authentification nécessaire
-|---|---|---|---|
+|---|---|---|
 | GET | `/health` | Non |
 | POST | `/predict` | Oui |
 | GET | `/predictions` | Oui |
@@ -208,7 +208,7 @@ La base **PostgreSQL** stocke le jeu de données d'origine, les entrées envoyé
 
 ### Schéma
 
-![Schéma de la base de données](Documentation/SchemaBDD.png)
+![Schéma de la base de données](Documentation/schemaBDD.png)
 
 | Table | Rôle |
 |---|---|
